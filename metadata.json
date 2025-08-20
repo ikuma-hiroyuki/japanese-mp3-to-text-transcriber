@@ -1,0 +1,6 @@
+{
+  "name": "Japanese MP3 to Text Transcriber",
+  "description": "An advanced web app using the Gemini API to transcribe MP3 files. It features audio chunking and a multi-step AI process optimized for high-accuracy Japanese transcription.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
